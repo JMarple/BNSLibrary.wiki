@@ -1,1 +1,5 @@
-Welcome to the BNSLibrary wiki!  This will be a place for documenting all the features found in BSNLib and to hopefully give clarification to any part of it that may be confusing for some.  
+Welcome to BNSLib, an open-source advanced programming library for VEX Robotics Competition Teams using RobotC!
+
+This wiki will be the main source of documentation for all of the features found in BNSLib. 
+
+This library has been developed and supported by [VEXU Team BNS](http://teambns.org/).
