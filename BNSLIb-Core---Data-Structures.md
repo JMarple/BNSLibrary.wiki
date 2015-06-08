@@ -60,7 +60,7 @@ CircularBuffesr actually implement an DynamicArray, so the calls are very simila
 
 To add to the buffer or get the next object:<br/>
 `float x1 = 123;`<br/
-`float x2 = 456;`<br/>>
+`float x2 = 456;`<br/>
 `CircularBufferAdd(&your_buffer, &x1); // Add 123 to the stack`<br/>
 `CircularBufferAdd(&your_buffer, &x2); // Add 456 to the stack`<br/>
 `float* y = CircularBufferGet(&your_buffer); // Remove the oldest element (123)`<br/>
